@@ -31,3 +31,19 @@ nav {
     grid-template-columns: repeat(2, 1fr);
     gap: 16px;
 }
+
+.card {
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(0,0,0,.12);
+    padding: 16px;
+    transition: transform .2s;
+}
+.card:hover {
+    transform: translateY(-6px);
+}
+
+@media (max-width: 768px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
