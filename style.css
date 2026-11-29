@@ -1,0 +1,33 @@
+html {
+    scroll-behavior: smooth;
+}
+/* portfolio styles */
+
+:root {
+    --bg: #fffaf0;
+    --text: #2b2d42;
+    --accent: #ff6b6b;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: Lato, sans-serif;
+    line-height: 1.6;
+}
+
+main{
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+nav {
+    display: flex;
+    gap: 12px;
+}
+
+.cards {
+    display:grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
