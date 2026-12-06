@@ -8,34 +8,96 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1> Inbound Justice </h1>
-        <nav>
-         <a href="#About">About</a>
-         <a href="#Projects">Projects</a>   
-         <a href="#Contact">Contact</a>    
-        </nav> 
+    <header class="site-header">
+        <a class="brand" href="#" aria-label="Inbound Justice home">
+            <span class="brand-mark">IJ</span>
+            <span>Inbound Justice</span>
+        </a>
+        <nav aria-label="Main navigation">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
     </header>
+
     <main>
-        <section id="About">
-            <h2> About </h2>
-            <p> My About Text</p>
+        <section class="hero" aria-labelledby="intro-title">
+            <div class="hero-copy">
+                <p class="eyebrow">Web developer</p>
+                <h1 id="intro-title">Building thoughtful things for the web.</h1>
+                <p class="hero-description">I’m Inbound Justice, a developer working across Python, JavaScript, HTML, and CSS.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">Explore my work</a>
+                    <a class="button button-secondary" href="#contact">Get in touch</a>
+                </div>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+                <div class="orb orb-one"></div>
+                <div class="orb orb-two"></div>
+                <div class="code-window">
+                    <div class="window-bar">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <div class="code-lines">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
         </section>
-        <section id="Projects">
-            <h2> Projects </h2>
+
+        <section class="section" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">About</p>
+                <h2>A little about me</h2>
+            </div>
+            <div class="about-grid">
+                <p class="lead">I enjoy turning ideas into clean, accessible experiences that feel as good to use as they look.</p>
+                <div>
+                    <p>My current interests include Python, JavaScript, HTML, and CSS. I’m always learning and looking for the next useful thing to build.</p>
+                    <p>Find me online under <strong>@InboundJustice</strong> on <a href="https://github.com/InboundJustice">GitHub</a>, <a href="https://mastodon.social/@InboundJustice">Mastodon</a>, and other social platforms.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="projects">
+            <div class="section-heading">
+                <p class="eyebrow">Selected work</p>
+                <h2>Projects</h2>
+            </div>
             <div class="cards">
                 <article class="card">
-                    <h3>My Project</h3>
-                    <p>Project Description</p>
-                    <img src="images/urmom.jpg" alt="Just an image of a project">
-                    <a href="#">View project</a>
+                    <div class="project-preview" aria-label="Decorative project preview">
+                        <div class="preview-sidebar"></div>
+                        <div class="preview-content">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <p class="card-label">Featured project</p>
+                        <h3>My Project</h3>
+                        <p>Project description goes here. Add a short summary of what it does and the problem it solves.</p>
+                        <a class="text-link" href="#">View project <span aria-hidden="true">→</span></a>
+                    </div>
                 </article>
             </div>
         </section>
-        <section id="Contact">
-            <h2> Contact </h2>
-            <p> My Contact Text</p>
+
+        <section class="contact" id="contact">
+            <p class="eyebrow">Contact</p>
+            <h2>Have something in mind?</h2>
+            <p>Let’s turn it into something real.</p>
+            <a class="button button-light" href="mailto:inboundjustice@gmail.com">inboundjustice@gmail.com</a>
         </section>
     </main>
+
+    <footer>
+        <p>© 2026 Inbound Justice</p>
+        <a href="#">Back to top ↑</a>
+    </footer>
 </body>
 </html>
